@@ -4,6 +4,7 @@ What's coming, roughly in order. Plans change; ideas from players are always wel
 [suggest one](../../issues/new/choose).
 
 ## Next
+- **Story Mode (1 January 2027):** a whole story to play, starting with the Lantern Light.
 - **Saturday at the fountain:** the Pond Singers move to the village fountain every Saturday.
 - More things to build together as a village.
 
