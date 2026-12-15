@@ -25,9 +25,12 @@ Founders Village, chat, pick up a skill, and show off what you're building.
 ## Things to do
 
 - **Skills to level:** mining, smithing, woodcutting, fishing, cooking, farming, construction, magic and more, each to level 100 with a skill cape.
+- **A living world:** trees that sway in the wind, rocks that crack as you mine them, food, stamina and sleep, and weather.
 - **Your own home:** buy a plot, design your house, furnish it, and add a garden.
 - **Farming at Meadowford:** grow crops on real-time timers in the allotments or your own garden.
-- **Combat Island:** duel other players with magic in the Colosseum, or team up for 2v2 battles.
+- **Combat Island:** duel other players with magic in the Colosseum, team up for 2v2 battles, or climb the Champions' Ladder.
+- **The Magic School:** take the train to Magic Island for six courses, 15 teachers and a new lesson every day.
+- **The Salty Gull:** cards, darts, arm wrestling and the perfect pint with the regulars, and Velvet's show at 7pm (18+).
 - **Build together:** the whole village chips in to build the fountain in the square, a piece per builder.
 - **Every building opens:** huts, cabins, the Longhouse, the Sun Temple, the Lighthouse and two mine caves, with a hidden chest somewhere each day.
 - **The Pond Singers:** six little monsters who each sing a note. Play them a tune, if you can find their song.
